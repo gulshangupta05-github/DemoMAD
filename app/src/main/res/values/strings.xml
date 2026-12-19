@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DemoAndroid</string>
+
+    <string name="demoname">Login Page</string>
+    <string name="et_user_name">Enter User Name</string>
+    <string name="et_user_password">Enter user password</string>
+    <string name="btnLogin">Login</string>
+</resources>
