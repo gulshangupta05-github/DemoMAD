@@ -14,13 +14,25 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DemoAndroid">
         <activity
-            android:name=".MainActivity"
+            android:name=".SAF.SixAFourteen"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"></activity>
+        <activity
+            android:name=".SixASeven"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"></activity>
+        <activity
+            android:name=".SixASixDivision"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
 
         </activity>
         <activity
-            android:name=".ActivityLifeCycle"
+            android:name=".SAF.SAFSecondActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SAF.CaculatorActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" >
             <intent-filter>

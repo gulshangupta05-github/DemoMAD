@@ -11,7 +11,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class ActivityLifeCycle extends AppCompatActivity {
+public class SixASeven extends AppCompatActivity {
     private static final String TAG= "LifeCylcle Demo";
     private static final String KEY_LOG= "Key_Log";
     private static final String KEY_COUNTER= "Key_Counter";

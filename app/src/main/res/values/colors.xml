@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="teal">#0F7B6C</color>
+    <color name="navy">#073042</color>
+    <color name="green">#3DDC84</color>
+    <color name="overlay">#A772AC</color>
+    <color name="cal_bg">#1E1E1E</color>
 </resources>

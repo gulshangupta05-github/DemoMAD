@@ -1,7 +1,7 @@
-package com.gulshan.demoandroid;
+package com.gulshan.demoandroid.SAF;
 
+import android.content.Intent;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -13,7 +13,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class MainActivity extends AppCompatActivity {
+import com.gulshan.demoandroid.R;
+
+public class SixAFourteen extends AppCompatActivity {
 
     EditText etUserName , etUserPassword;
     Button btnLogin;
@@ -26,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        Toast.makeText(MainActivity.this, "Login Successful. on resume", Toast.LENGTH_SHORT).show();
+        Toast.makeText(SixAFourteen.this, "Login Successful. on resume", Toast.LENGTH_SHORT).show();
 
     }
 
@@ -34,7 +36,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_sixafourteen);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -52,9 +54,12 @@ public class MainActivity extends AppCompatActivity {
                 String userPassword = etUserPassword.getText().toString().trim();
 
                 if (username.isEmpty() || userPassword.isEmpty()){
-                    Toast.makeText(MainActivity.this, "Please enter user name and password", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(SixAFourteen.this, "Please enter user name and password", Toast.LENGTH_SHORT).show();
                 }else {
-                    Toast.makeText(MainActivity.this, "Login Successful.", Toast.LENGTH_SHORT).show();
+                    // Explicit Intent
+                    Intent intent = new Intent(SixAFourteen.this, SAFSecondActivity.class);
+                    intent.putExtra("user_name",username);
+                    startActivity(intent);
                 }
             }
         });

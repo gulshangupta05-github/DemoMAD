@@ -7,18 +7,17 @@
     android:orientation="vertical"
     android:id="@+id/main"
     android:gravity="center"
-    tools:context=".MainActivity">
+    tools:context=".SAF.SixAFourteen">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:textSize="40dp"
         android:text="@string/demoname"
+        android:textStyle="bold"
         android:layout_marginTop="100dp"
-        app:layout_constraintBottom_toBottomOf="parent"
         android:layout_marginBottom="20dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+      />
 
     <EditText
         android:layout_width="match_parent"
